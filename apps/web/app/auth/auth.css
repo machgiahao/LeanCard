@@ -1,0 +1,28 @@
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(-2deg); }
+  50%       { transform: translateY(-14px) rotate(0deg); }
+}
+
+.card-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.auth-hero-panel {
+  background: linear-gradient(
+    135deg,
+    oklch(0.42 0.2 262.88) 0%,
+    oklch(0.31 0.18 289) 100%
+  );
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.glass-card-shadow {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
